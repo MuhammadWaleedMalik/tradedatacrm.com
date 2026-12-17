@@ -99,7 +99,7 @@ const demoFormData = {
   buttonText: "Submit",
   whatsappNumber: "+852-84320133",
   phoneNumber: "12345678",
-  email: "emarketing@tendata.cn",
+  email: "contact@tradedatacrm.invalid",
   qrImageKey: "qrCode",
 };
 
