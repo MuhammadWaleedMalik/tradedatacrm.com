@@ -76,7 +76,7 @@ export default function SignUpPage() {
                 <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                   <FaEnvelope className="text-gray-400 text-sm" />
                 </div>
-                <input type="email" name="email" value={formData.email} onChange={handleChange} className="w-full pl-9 pr-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#e8a735] outline-none bg-gray-50 focus:bg-white text-sm" placeholder="john@company.com" />
+                <input type="email" name="email" value={formData.email} onChange={handleChange} className="w-full pl-9 pr-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#e8a735] outline-none bg-gray-50 focus:bg-white text-sm" placeholder="Email address" />
               </div>
             </div>
 
