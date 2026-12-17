@@ -16,7 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tendata - Trade Data CRM",
+  icons: {"icon":"/tradedatacrm.ico"},
+
+  title: "tradedatacrm",
   description: "Market Analysis, Customer Development, Competitor Monitoring",
 };
 
