@@ -20,12 +20,7 @@ function CheckoutForm() {
   const selectedPackage = searchParams.get("package") || "basic";
   const price = priceMap[selectedPackage] || 99;
 
-  const [form, setForm] = useState({
-    cardName: "",
-    cardNumber: "",
-    expiryDate: "",
-    cvv: "",
-  });
+  
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
@@ -34,49 +29,21 @@ function CheckoutForm() {
     }
   }, [user, router]);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    let { name, value } = e.target;
-    if (name === "cardNumber") {
-      value = value.replace(/\D/g, "").slice(0, 16);
-      value = value.replace(/(.{4})/g, "$1 ").trim();
-    }
-    if (name === "cvv") {
-      value = value.replace(/\D/g, "").slice(0, 3);
-    }
-    if (name === "expiryDate") {
-      value = value.replace(/\D/g, "").slice(0, 4);
-      if (value.length >= 3) {
-        value = value.slice(0, 2) + "/" + value.slice(2);
-      }
-    }
-    setForm({ ...form, [name]: value });
-  };
+  
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!form.cardName || !form.cardNumber || !form.expiryDate || !form.cvv) {
-      toast.error("Please fill in all card details");
-      return;
-    }
+    
     setSubmitting(true);
     try {
       const res = await fetch("/api/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          userId: user?.id,
-          userName: user?.name,
-          userEmail: user?.email,
-          packageType: selectedPackage,
-          cardName: form.cardName,
-          cardNumber: form.cardNumber.replace(/\s/g, ""),
-          expiryDate: form.expiryDate,
-          cvv: form.cvv,
-        }),
+        body: JSON.stringify({ packageType: selectedPackage }),
       });
       const data = await res.json();
       if (res.ok) {
-        toast.success("Payment successful! Package activated.");
+        toast.success("Demo checkout complete Package activated.");
         await refreshUser();
         router.push("/");
       } else {
@@ -146,68 +113,17 @@ function CheckoutForm() {
               <div className="bg-white rounded-2xl shadow-lg p-8">
                 <div className="flex items-center gap-3 mb-6">
                   <FaCreditCard className="text-[#1a5f7a] text-xl" />
-                  <h3 className="text-lg font-bold text-gray-900">Payment Details</h3>
+                  <h3 className="text-lg font-bold text-gray-900">Demo checkout</h3>
                 </div>
 
                 <form onSubmit={handleSubmit} className="space-y-5">
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">Cardholder Name</label>
-                    <input
-                      type="text"
-                      name="cardName"
-                      value={form.cardName}
-                      onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#1a5f7a] outline-none bg-gray-50 focus:bg-white transition text-sm"
-                      placeholder="John Doe"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">Card Number</label>
-                    <input
-                      type="text"
-                      name="cardNumber"
-                      value={form.cardNumber}
-                      onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#1a5f7a] outline-none bg-gray-50 focus:bg-white transition text-sm font-mono tracking-wider"
-                      placeholder="4242 4242 4242 4242"
-                    />
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1">Expiry Date</label>
-                      <input
-                        type="text"
-                        name="expiryDate"
-                        value={form.expiryDate}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#1a5f7a] outline-none bg-gray-50 focus:bg-white transition text-sm"
-                        placeholder="MM/YY"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1">CVV</label>
-                      <input
-                        type="text"
-                        name="cvv"
-                        value={form.cvv}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#1a5f7a] outline-none bg-gray-50 focus:bg-white transition text-sm"
-                        placeholder="123"
-                      />
-                    </div>
-                  </div>
-
-                  <button
+                <p role="note">Demo checkout. No payment will be charged.</p>
+                <button
                     type="submit"
                     disabled={submitting}
                     className="w-full bg-[#1a5f7a] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#13495e] transition duration-200 shadow-lg hover:shadow-xl disabled:opacity-50 flex items-center justify-center gap-2 mt-4"
-                  >
-                    <FaLock className="text-sm" />
-                    {submitting ? "Processing..." : `Pay $${price}`}
-                  </button>
-                </form>
+                  >Confirm demo checkout</button>
+              </form>
               </div>
             </div>
           </div>
