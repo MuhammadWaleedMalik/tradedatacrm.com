@@ -12,7 +12,7 @@ const SettingsSchema = new Schema<ISettings>(
     contactEmail: { type: String, default: "info@tendata.com" },
     contactPhone: { type: String, default: "(+86) 187 2199 2033" },
     contactAddress: { type: String, default: "Shanghai, China" },
-    siteName: { type: String, default: "Tendata" },
+    siteName: { type: String, default: "TradeDataCRM" },
   },
   { timestamps: true }
 );

@@ -13,14 +13,14 @@ export default function BlogsPage() {
     { title: "Top 5 Emerging Markets for Electronic Goods", date: "May 08, 2026", category: "Market Analysis" },
     { title: "Understanding HS Codes: A comprehensive overview", date: "May 05, 2026", category: "Education" },
     { title: "The Impact of New Trade Tariffs in Southeast Asia", date: "May 01, 2026", category: "Industry News" },
-    { title: "Maximizing ROI with Tendata iTrader V5.0", date: "April 28, 2026", category: "Product Updates" },
+    { title: "Maximizing ROI with TradeDataCRM iTrader V5.0", date: "April 28, 2026", category: "Product Updates" },
     { title: "Navigating Customs Data for Competitive Intelligence", date: "April 20, 2026", category: "Strategy" },
   ];
 
   return (
     <div className="min-h-screen bg-gray-50 pb-20">
       <section className="py-20 bg-[#1a5f7a] text-white text-center">
-        <h1 className="text-5xl font-bold mb-4">Tendata Blog</h1>
+        <h1 className="text-5xl font-bold mb-4">TradeDataCRM Blog</h1>
         <p className="text-xl text-blue-200">Insights, guides, and strategies for global trade professionals.</p>
       </section>
 

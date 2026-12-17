@@ -7,7 +7,7 @@ import { FaArrowRight, FaQuoteLeft } from "react-icons/fa";
 
 export default function CasesPage() {
   const cases = [
-    { company: "Global Tech Electronics", result: "Increased export sales by 45% in 6 months using Tendata's buyer database.", industry: "Electronics" },
+    { company: "Global Tech Electronics", result: "Increased export sales by 45% in 6 months using TradeDataCRM's buyer database.", industry: "Electronics" },
     { company: "Prime Agro Exports", result: "Discovered 3 new highly profitable target markets in Europe.", industry: "Agriculture" },
     { company: "Steel Dynamics Co.", result: "Successfully monitored a top competitor and secured 5 major contracts.", industry: "Manufacturing" },
     { company: "Oceania Logistics", result: "Optimized shipping routes by analyzing global port congestion data.", industry: "Logistics" },
@@ -17,7 +17,7 @@ export default function CasesPage() {
     <div className="min-h-screen bg-white pb-20">
       <section className="py-24 bg-[#DEE8FF] text-center">
         <h1 className="text-5xl font-bold mb-4 text-[#1a5f7a]">Customer Success Cases</h1>
-        <p className="text-xl text-gray-700 max-w-2xl mx-auto">See how businesses across the globe are using Tendata to drive international growth and outsmart the competition.</p>
+        <p className="text-xl text-gray-700 max-w-2xl mx-auto">See how businesses across the globe are using TradeDataCRM to drive international growth and outsmart the competition.</p>
       </section>
 
       <section className="container mx-auto px-6 py-20">

@@ -15,7 +15,7 @@ export default function FranchisePage() {
       <section className="relative py-24 bg-[#DEE8FF] text-center">
         <div className="container mx-auto px-6 max-w-4xl">
           <motion.h1 initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="text-5xl md:text-6xl font-bold mb-6" style={{ color: PRIMARY_COLOR }}>
-            Join the Tendata Franchise
+            Join the TradeDataCRM Franchise
           </motion.h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="text-xl text-gray-700 mb-8">
             Become a partner of the world's leading global trade data service provider and share in the booming digital trade economy.
@@ -30,7 +30,7 @@ export default function FranchisePage() {
 
       <section className="container mx-auto px-6 py-20">
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold text-[#1a5f7a]">Why Partner with Tendata?</h2>
+          <h2 className="text-3xl font-bold text-[#1a5f7a]">Why Partner with TradeDataCRM?</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-lg transition">
@@ -46,7 +46,7 @@ export default function FranchisePage() {
               <FaHandshake size={32} />
             </div>
             <h3 className="text-xl font-bold mb-4">Brand Authority</h3>
-            <p className="text-gray-600">Leverage Tendata's 20-year industry reputation, 10B+ data records, and 50,000+ satisfied clients worldwide.</p>
+            <p className="text-gray-600">Leverage TradeDataCRM's 20-year industry reputation, 10B+ data records, and 50,000+ satisfied clients worldwide.</p>
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} viewport={{ once: true }} className="text-center p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-lg transition">

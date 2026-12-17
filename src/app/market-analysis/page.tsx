@@ -56,7 +56,7 @@ const modulesData = [
   },
   {
     id: "mytendata",
-    name: "My Tendata",
+    name: "My TradeDataCRM",
     tagline: "Master sub account management",
     description: "More clear workflow and permissions",
     icon: FaUserCog,
@@ -69,14 +69,14 @@ const modulesData = [
 const moduleDetails = {
   tinfo: {
     title: "T-info",
-    subtitle: "tendata itrader, tendata t-info",
+    subtitle: "TradeDataCRM itrader, TradeDataCRM t-info",
     heading: "Track Global Transaction Details of a Product and Gain Insight into Market Changes",
-    description: "Through Tendata T-info import export data analysis tools, one-click to search and track global transaction details of a certain product, import data and export data to reflect the procurement and supply of the entire supply chain. The import export data analysis tool helps companies gain insight into market changes, enabling them to grasp the low and peak procurement seasons of different markets and accurately locate their target market.",
+    description: "Through TradeDataCRM T-info import export data analysis tools, one-click to search and track global transaction details of a certain product, import data and export data to reflect the procurement and supply of the entire supply chain. The import export data analysis tool helps companies gain insight into market changes, enabling them to grasp the low and peak procurement seasons of different markets and accurately locate their target market.",
     features: [
       {
         title: "import data",
         description: "In-Depth Analysis of the Target Market to Locate High-Value Areas",
-        detail: "Through the multi-dimensional analysis of buyers, suppliers, quantities, and prices in the global market, Tendata T-info import export data analysis tools help companies understand the trade trends and distribution in the global market, and effectively identify target markets by large purchase volume, sufficient opportunities and high profits.",
+        detail: "Through the multi-dimensional analysis of buyers, suppliers, quantities, and prices in the global market, TradeDataCRM T-info import export data analysis tools help companies understand the trade trends and distribution in the global market, and effectively identify target markets by large purchase volume, sufficient opportunities and high profits.",
       },
       {
         title: "export data",
@@ -91,7 +91,7 @@ const moduleDetails = {
     title: "T-discovery",
     subtitle: "t-discovery",
     heading: "A Variety of Import Data & Export Data Resources, Efficiently Develop Customers",
-    description: "Through Tendata T-discovery import database, one-click to search global active customers by import and export trade data, allowing for a comprehensive understanding of existing buyers and new buyers in the target market. Tendata T-discovery importer database helps companies quickly match customer groups that are suitable for development, leading to effective market targeting and customer acquisition.",
+    description: "Through TradeDataCRM T-discovery import database, one-click to search global active customers by import and export trade data, allowing for a comprehensive understanding of existing buyers and new buyers in the target market. TradeDataCRM T-discovery importer database helps companies quickly match customer groups that are suitable for development, leading to effective market targeting and customer acquisition.",
     features: [
       {
         title: "import database",
@@ -114,7 +114,7 @@ const moduleDetails = {
     description: "Provide one-stop analysis and monitoring functions such as market analysis, product analysis, competitor analysis, and customer analysis required for the development of high-value customers in your business growth, and improve the efficiency of data analysis.",
     features: [
       {
-        title: "tendata itrader, t-rader",
+        title: "TradeDataCRM itrader, t-rader",
         description: "Intelligent monitoring helps discover business opportunities",
         detail: "There is no need for frequent input for querying, statistics and analysis. With one-time scheme configuration, you can have real-time updated dynamic data such as trade, customers, competitors, products, etc., and permanent intelligent monitoring to discover business opportunities from changes.",
       },
@@ -128,25 +128,25 @@ const moduleDetails = {
     imageKey: "tinsight",
   },
   mytendata: {
-    title: "My Tendata",
+    title: "My TradeDataCRM",
     subtitle: "company information",
     heading: "Main and Sub-account Permission Classification",
     description: "Complete control over your team's access and data security with hierarchical permission management.",
     features: [
       {
         title: "Main and Sub-account",
-        description: "Tendata iTrader allocate permissions and functions to each user of different level to secure company information assets.",
+        description: "TradeDataCRM iTrader allocate permissions and functions to each user of different level to secure company information assets.",
         detail: "Set granular access controls for different team members based on their roles and responsibilities.",
       },
       {
         title: "Shared Customers",
-        description: "Tendata iTrader synchronize and share data and collaborate among users to greatly improve work efficiency",
+        description: "TradeDataCRM iTrader synchronize and share data and collaborate among users to greatly improve work efficiency",
         detail: "Enable seamless collaboration with shared customer data and synchronized communication history.",
       },
       {
         title: "Work Progress Tracking",
         description: "Check in-time subordinates' work progress and results",
-        detail: "Tendata iTrader provides real-time viewing of work data such as the volume of emails between salesmen and customers, data downloads, etc., and make reasonable work assessment indicators for subordinates.",
+        detail: "TradeDataCRM iTrader provides real-time viewing of work data such as the volume of emails between salesmen and customers, data downloads, etc., and make reasonable work assessment indicators for subordinates.",
       },
     ],
     ctaText: "Consult Now",
@@ -188,7 +188,7 @@ export default function MarketAnalysisPage() {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>Tendata iTrader V5.0</h1>
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>TradeDataCRM iTrader V5.0</h1>
               <p className="text-2xl md:text-3xl font-semibold mb-4" style={{ color: ACCENT_COLOR }}>Global Import Data and Export Data Provider</p>
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link href="/about" className="inline-flex items-center gap-2 px-6 py-2 rounded-lg font-semibold border-2 transition" style={{ borderColor: PRIMARY_COLOR, color: PRIMARY_COLOR }}>
@@ -200,7 +200,7 @@ export default function MarketAnalysisPage() {
               </div>
             </div>
             <div className="hidden lg:block">
-              <img src={imagesArray.hero} alt="Tendata iTrader V5.0" className="rounded-2xl shadow-2xl" />
+              <img src={imagesArray.hero} alt="TradeDataCRM iTrader V5.0" className="rounded-2xl shadow-2xl" />
             </div>
           </div>
         </div>
@@ -212,7 +212,7 @@ export default function MarketAnalysisPage() {
           
           {/* Tagline */}
           <div className="text-center mb-12">
-            <p className="text-lg text-gray-600">tendata itrader, import data, export data, data import, data export</p>
+            <p className="text-lg text-gray-600">TradeDataCRM itrader, import data, export data, data import, data export</p>
             <h2 className="text-3xl font-bold mt-3" style={{ color: PRIMARY_COLOR }}>Provide Persistent Growth Support</h2>
             <p className="text-gray-500 mt-2">Link up all import data & export data scenarios</p>
           </div>

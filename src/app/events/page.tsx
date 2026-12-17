@@ -10,14 +10,14 @@ const PRIMARY_COLOR = "#1a5f7a";
 export default function EventsPage() {
   const events = [
     { title: "Global Trade Summit 2026", date: "June 15-17, 2026", location: "Shanghai, China", type: "Conference" },
-    { title: "Tendata User Training: Mastering iTrader V5", date: "July 05, 2026", location: "Online Webinar", type: "Webinar" },
+    { title: "TradeDataCRM User Training: Mastering iTrader V5", date: "July 05, 2026", location: "Online Webinar", type: "Webinar" },
     { title: "International Logistics Expo", date: "August 20-22, 2026", location: "Frankfurt, Germany", type: "Exhibition" },
   ];
 
   return (
     <div className="min-h-screen bg-gray-50 pb-20">
       <section className="py-20 bg-[#1a5f7a] text-white text-center">
-        <h1 className="text-5xl font-bold mb-4">Tendata Events</h1>
+        <h1 className="text-5xl font-bold mb-4">TradeDataCRM Events</h1>
         <p className="text-xl text-blue-200">Join us at upcoming webinars, exhibitions, and trade summits.</p>
       </section>
 

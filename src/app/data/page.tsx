@@ -117,7 +117,7 @@ export default function DataPage() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-lg md:text-xl text-blue-100 mb-6 leading-relaxed"
           >
-            The global import export data provided by Tendata database refers to the import and export transaction data from customs of various countries in globe, which covering exclusive transportation information of supply chain. Whether you are looking for global importers or exporters, buyers or competitors, Tendata is able to provide their detailed information.
+            The global import export data provided by TradeDataCRM database refers to the import and export transaction data from customs of various countries in globe, which covering exclusive transportation information of supply chain. Whether you are looking for global importers or exporters, buyers or competitors, TradeDataCRM is able to provide their detailed information.
           </motion.p>
           
           <motion.p 
@@ -126,7 +126,7 @@ export default function DataPage() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-lg md:text-xl text-blue-100 mb-10 leading-relaxed font-semibold"
           >
-            In tendata platform, you can access import export data of more than 200 countries in globe, which including detailed customs data of 91 countries and export data of 84 countries.
+            In TradeDataCRM platform, you can access import export data of more than 200 countries in globe, which including detailed customs data of 91 countries and export data of 84 countries.
           </motion.p>
 
           <motion.div 
@@ -151,7 +151,7 @@ export default function DataPage() {
           <FadeInUp className="text-center max-w-4xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-[#1a5f7a] mb-6">Global Import Export Data Statistics by Country</h2>
             <p className="text-gray-600 text-lg leading-relaxed">
-              Tendata customs data contains comprehensive shipment details of trade activities of global importers and exporters which covers Importers, Exporters, Companies Name, HS Codes, Specification, Price, Quantity, Country of origin and Destination, Port of origin and destination, Suppliers, etc.
+              TradeDataCRM customs data contains comprehensive shipment details of trade activities of global importers and exporters which covers Importers, Exporters, Companies Name, HS Codes, Specification, Price, Quantity, Country of origin and Destination, Port of origin and destination, Suppliers, etc.
             </p>
           </FadeInUp>
 
@@ -231,7 +231,7 @@ export default function DataPage() {
             <SlideIn direction="right">
               <h2 className="text-3xl md:text-4xl font-bold text-[#1a5f7a] mb-6">Faster Expand Potential Customers</h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                Through Tendata T-info, input your product name, HS code, name of importer or exporter, country of origin, country of destination, port, and you can view the import export data of more than 500 million companies around the world last year.
+                Through TradeDataCRM T-info, input your product name, HS code, name of importer or exporter, country of origin, country of destination, port, and you can view the import export data of more than 500 million companies around the world last year.
               </p>
               
               <div className="grid grid-cols-2 gap-6 mb-8">
@@ -264,7 +264,7 @@ export default function DataPage() {
             <SlideIn direction="left" className="order-2 lg:order-1">
               <h2 className="text-3xl md:text-4xl font-bold text-[#1a5f7a] mb-6">Company Analysis</h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                By Import Export Data, Tendata provides over 10 billion of revealing company product import and export trade trends, recent import and export records, preferred origin or target markets, preferred HS codes for imported and exported products, and even provides a list of their buyers and suppliers, allowing you to view competitor offers.
+                By Import Export Data, TradeDataCRM provides over 10 billion of revealing company product import and export trade trends, recent import and export records, preferred origin or target markets, preferred HS codes for imported and exported products, and even provides a list of their buyers and suppliers, allowing you to view competitor offers.
               </p>
               
               <div className="grid grid-cols-2 gap-6 mb-8">
@@ -386,7 +386,7 @@ export default function DataPage() {
             <SlideIn direction="left" className="order-2 lg:order-1">
               <h2 className="text-3xl md:text-4xl font-bold text-[#1a5f7a] mb-6">Competitor Monitoring</h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                At any time, competitors monitoring will help importers and exporters to grasp the market price changes and whether there are new suppliers participating in the market competition. With Tendata's you can grasp the market changes in the first time and grasp the initiative of marketing.
+                At any time, competitors monitoring will help importers and exporters to grasp the market price changes and whether there are new suppliers participating in the market competition. With TradeDataCRM's you can grasp the market changes in the first time and grasp the initiative of marketing.
               </p>
               
               <div className="grid grid-cols-2 gap-6 mb-8">

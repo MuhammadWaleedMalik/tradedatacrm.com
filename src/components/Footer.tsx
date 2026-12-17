@@ -16,7 +16,7 @@ const Footer = () => {
     contactEmail: "contact@tradedatacrm.invalid",
     contactPhone: "(+86) 187 2199 2033",
     contactAddress: "Shanghai, China",
-    siteName: "Tendata",
+    siteName: "TradeDataCRM",
   });
 
   useEffect(() => {

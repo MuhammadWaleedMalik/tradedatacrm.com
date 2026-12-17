@@ -56,7 +56,7 @@ export default function CustomerRelationshipPage() {
           <div className="md:w-1/2 p-12 flex flex-col justify-center">
             <h2 className="text-3xl font-bold mb-4 text-[#e8a735]">Designed for Global Trade</h2>
             <p className="text-blue-100 text-lg mb-6">
-              Unlike generic CRMs, Tendata's customer relationship tools are built specifically for the complexities of international trade. Manage multi-currency deals, track international shipping documents, and bridge time zones effortlessly.
+              Unlike generic CRMs, TradeDataCRM's customer relationship tools are built specifically for the complexities of international trade. Manage multi-currency deals, track international shipping documents, and bridge time zones effortlessly.
             </p>
             <Link href="/contact" className="inline-flex w-max items-center gap-2 px-6 py-3 rounded-lg font-semibold bg-white text-[#1a5f7a] transition hover:bg-gray-100">
               Contact Sales

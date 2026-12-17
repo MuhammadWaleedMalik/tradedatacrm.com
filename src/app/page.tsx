@@ -113,8 +113,8 @@ const sliderData = [
 // STATS DATA
 // ============================================================================
 const statsData = {
-  heading: "Who Is Tendata?",
-  subheading: "Shanghai Tendata is powered by intelligent learning and data visualization to provide you with import export data on global trades, aiming to improve your import export business.",
+  heading: "Who Is TradeDataCRM?",
+  subheading: "Shanghai TradeDataCRM is powered by intelligent learning and data visualization to provide you with import export data on global trades, aiming to improve your import export business.",
   stats: [
     { value: "228+", label: "Countries of Trade Data", icon: FaGlobe },
     { value: "850M+", label: "Buyers and Sellers", icon: FaUsers },
@@ -138,12 +138,12 @@ const blogData = [
 // DATA CATEGORIES
 // ============================================================================
 const dataCategoriesData = {
-  heading: "Which Data Categories Does Tendata Cover?",
+  heading: "Which Data Categories Does TradeDataCRM Cover?",
   subheading: "Professional • Intelligent • Efficient",
   categories: [
-    { id: 1, title: "Customer Contact Info", description: "Shanghai Tendata provides accurate global contact information for importers and exporters, including their exact E-Mail addresses, cell phone numbers, and other social media accounts.", imageKey: "dataContact" },
-    { id: 2, title: "Trade Data", description: "Tendata iTrader provides you with accurate import export data from more than 200 countries, their purchasing status, supplier status, and customs information.", imageKey: "dataTrade" },
-    { id: 3, title: "Market Trend Analysis", description: "Tendata iTrader helps you distinguish useful import export business data, provide exact HS codes for your products, and summarize transaction trends.", imageKey: "dataMarket" },
+    { id: 1, title: "Customer Contact Info", description: "Shanghai TradeDataCRM provides accurate global contact information for importers and exporters, including their exact E-Mail addresses, cell phone numbers, and other social media accounts.", imageKey: "dataContact" },
+    { id: 2, title: "Trade Data", description: "TradeDataCRM iTrader provides you with accurate import export data from more than 200 countries, their purchasing status, supplier status, and customs information.", imageKey: "dataTrade" },
+    { id: 3, title: "Market Trend Analysis", description: "TradeDataCRM iTrader helps you distinguish useful import export business data, provide exact HS codes for your products, and summarize transaction trends.", imageKey: "dataMarket" },
   ],
 };
 
@@ -164,7 +164,7 @@ const continentsData = [
 // CUSTOMER REVIEWS
 // ============================================================================
 const customerReviewsData = [
-  { id: 1, text: "Tendata has transformed our global sourcing strategy. The trade data is incredibly accurate!", company: "Global Import Export Co.", imageKey: "client1", name: "Sarah Johnson" },
+  { id: 1, text: "TradeDataCRM has transformed our global sourcing strategy. The trade data is incredibly accurate!", company: "Global Import Export Co.", imageKey: "client1", name: "Sarah Johnson" },
   { id: 2, text: "The contact information provided helped us connect with key decision makers directly.", company: "Asia Trading Ltd.", imageKey: "client2", name: "Michael Chen" },
   { id: 3, text: "Market analysis tools gave us insights we couldn't find anywhere else.", company: "Euro Logistics Group", imageKey: "client3", name: "Emma Watson" },
   { id: 4, text: "Best investment we made for our export business growth this year.", company: "American Exporters Inc.", imageKey: "client4", name: "David Miller" },
@@ -177,14 +177,14 @@ const customerReviewsData = [
 // ============================================================================
 const newsData = {
   popularArticles: [
-    { title: "Tendata AI Fully Upgraded！", link: "/news/ai-upgrade", date: "Mar 15, 2026" },
-    { title: "Tendata Relocates to a New Headquarters in 2026！", link: "/news/relocation", date: "Mar 10, 2026" },
-    { title: "Tendata Selected as a \"2025 Shanghai Producer Services Demonstration Case\"", link: "/news/award", date: "Mar 5, 2026" },
+    { title: "TradeDataCRM AI Fully Upgraded！", link: "/news/ai-upgrade", date: "Mar 15, 2026" },
+    { title: "TradeDataCRM Relocates to a New Headquarters in 2026！", link: "/news/relocation", date: "Mar 10, 2026" },
+    { title: "TradeDataCRM Selected as a \"2025 Shanghai Producer Services Demonstration Case\"", link: "/news/award", date: "Mar 5, 2026" },
   ],
   latestNews: [
     { title: "Biggest Mexican Imports in 2025: Top Products, Suppliers & Trade Data Analysis", link: "/news/mexico-imports", date: "Mar 12, 2026" },
-    { title: "Global Pharmaceuticals Importers Landscape | Tendata Analysis", link: "/news/pharmaceuticals", date: "Mar 8, 2026" },
-    { title: "Leading Romania's Exports Products in 2025 - Tendata", link: "/news/romania-exports", date: "Mar 3, 2026" },
+    { title: "Global Pharmaceuticals Importers Landscape | TradeDataCRM Analysis", link: "/news/pharmaceuticals", date: "Mar 8, 2026" },
+    { title: "Leading Romania's Exports Products in 2025 - TradeDataCRM", link: "/news/romania-exports", date: "Mar 3, 2026" },
   ],
 };
 
@@ -350,8 +350,8 @@ export default function HomePage() {
       <FadeInUp className="py-24" style={{ backgroundColor: BG_BLOG }}>
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-2xl md:text-3xl font-bold mb-4" style={{ color: "black" }}>What Can Tendata Help You With?</h2>
-            <p className="text-gray-900 text-lg">Tendata iTrader provides professional and comprehensive import export business application solutions</p>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4" style={{ color: "black" }}>What Can TradeDataCRM Help You With?</h2>
+            <p className="text-gray-900 text-lg">TradeDataCRM iTrader provides professional and comprehensive import export business application solutions</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {blogData.map((blog, index) => {
@@ -409,7 +409,7 @@ export default function HomePage() {
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>The Global Import & Export Online Database</h2>
-            <p className="text-gray-600 text-lg">Tendata covers detailed customs data, supplier data, shipment data, and customer contact information needed for import export business</p>
+            <p className="text-gray-600 text-lg">TradeDataCRM covers detailed customs data, supplier data, shipment data, and customer contact information needed for import export business</p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div className="lg:col-span-1 bg-white rounded-xl shadow-md p-6">
@@ -441,7 +441,7 @@ export default function HomePage() {
       <div className="py-24" style={{ backgroundColor: BG_REVIEWS }}>
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Which Clients Have Tendata Platform Served?</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Which Clients Have TradeDataCRM Platform Served?</h2>
             <p className="text-gray-200 text-lg">Import & export companies, logistics, science researches institutes, financial corporations, government and other various industrial organizations.</p>
           </div>
           <Marquee>
@@ -505,7 +505,7 @@ export default function HomePage() {
       {/* ===== PAGE 8: FULL WIDTH BANNER ===== */}
       <FadeInUp>
         <div className="w-full">
-          <img src={imagesArray.fullWidthBanner} alt="Tendata Global Coverage" className="w-full h-auto object-cover" />
+          <img src={imagesArray.fullWidthBanner} alt="TradeDataCRM Global Coverage" className="w-full h-auto object-cover" />
         </div>
       </FadeInUp>
 

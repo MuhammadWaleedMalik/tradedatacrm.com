@@ -32,7 +32,7 @@ export default function DemoPage() {
       <div className="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center" style={{ backgroundColor: PRIMARY_COLOR }}>
         <motion.div initial={{ opacity: 0, x: -50 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8 }}>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Get a Personalized Demo of Tendata iTrader
+            Get a Personalized Demo of TradeDataCRM iTrader
           </h1>
           <p className="text-xl text-blue-100 mb-10 leading-relaxed">
             Discover how our global trade data and market intelligence platform can help you find new buyers, monitor competitors, and grow your export business.
@@ -64,7 +64,7 @@ export default function DemoPage() {
 
           <div className="mt-16 pt-8 border-t border-blue-800">
             <p className="text-sm text-blue-300 italic">
-              "Tendata completely transformed how we find international clients. The data accuracy is unmatched."
+              "TradeDataCRM completely transformed how we find international clients. The data accuracy is unmatched."
             </p>
             <p className="text-white font-semibold mt-2">- Global Trade Director, Fortune 500 Company</p>
           </div>

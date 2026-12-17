@@ -41,7 +41,7 @@ const imagesArray: Record<string, string> = {
 const sliderData = [
   {
     id: 1,
-    heading: "Tendata Solutions",
+    heading: "TradeDataCRM Solutions",
     subheading: "Global Trade Intelligence",
     description: "Access real-time import and export data from 200+ countries to grow your business globally.",
     imageKey: "slider1",
@@ -72,7 +72,7 @@ const sliderData = [
 // SECTION 1: Quick Find Buyers and Suppliers (Image Left, Text Right)
 // ============================================================================
 const quickFindData = {
-  badge: "tendata solutions",
+  badge: "TradeDataCRM solutions",
   title: "Quickly Find Buyers and Suppliers",
   description: "Your next customer may be in another country. Use our importdata and exportdata to make the search of potential buyers and suppliers more efficient and successful.",
   ctaText: "Request Free Demo",
@@ -83,9 +83,9 @@ const quickFindData = {
 // SECTION 2: Digital Import and Export Marketing (Image Right, Text Left)
 // ============================================================================
 const digitalMarketingData = {
-  badge: "tendata solutions",
+  badge: "TradeDataCRM solutions",
   title: "Digital Import and Export Marketing",
-  subtitle: "Tendata Solutions",
+  subtitle: "TradeDataCRM Solutions",
   description: "Get latest import & export trade information and start to get new trade opportunities and increase your import export businesses around the world.",
   imageKey: "digitalMarketing",
 };
@@ -130,13 +130,13 @@ const customerDevelopmentData = {
     },
     {
       title: "One Click to Acquire Executive Contact Info",
-      description: "With Tendata Solutions, you can view real-time contact information for 130 million companies worldwide by searching the Internet for importdata and exportdata for 141 countries.",
+      description: "With TradeDataCRM Solutions, you can view real-time contact information for 130 million companies worldwide by searching the Internet for importdata and exportdata for 141 countries.",
       detail: "You don't need to look for additional ways to do customer development other than to view these trade importdata & exportdata. All you need to do is focus on sales.",
     },
     {
       title: "Improve Customer Development Efficiency",
-      description: "Tendata iTrader multi-dimensional importdata & exportdata contains news, company structure, change of executive name, finance, etc.",
-      detail: "Tendata solutions can help you identify decision makers accurately and find customers efficiently.",
+      description: "TradeDataCRM iTrader multi-dimensional importdata & exportdata contains news, company structure, change of executive name, finance, etc.",
+      detail: "TradeDataCRM solutions can help you identify decision makers accurately and find customers efficiently.",
     },
   ],
   ctaText: "Free Demo",
@@ -179,16 +179,16 @@ const customerRelationshipData = {
     {
       title: "Insight into Customer Trends",
       description: "Fully understand the purchasing habits of cooperative customers by importing and exporting trade data, utilizing customer relationship management (CRM) techniques.",
-      detail: "Tendata enables companies to deeply understand the transaction time and frequency of customers, and adjust communication strategies at any time to prevent customer churn.",
+      detail: "TradeDataCRM enables companies to deeply understand the transaction time and frequency of customers, and adjust communication strategies at any time to prevent customer churn.",
     },
     {
       title: "Research on Potential Chances",
       description: "To judge the type of purchasing products, purchase quantity, and purchase price of the existing customers, and manage customer data through customer relationship management systems.",
-      detail: "Tendata helps in identifying opportunities for new or cross-selling through the current channels, ultimately maximizing customer value and increasing sales.",
+      detail: "TradeDataCRM helps in identifying opportunities for new or cross-selling through the current channels, ultimately maximizing customer value and increasing sales.",
     },
     {
       title: "Smart Push Message",
-      description: "Tendata's customer relationship management system allows for intelligent push notifications, providing you with updated information and saving your time in verifying what needs to be done.",
+      description: "TradeDataCRM's customer relationship management system allows for intelligent push notifications, providing you with updated information and saving your time in verifying what needs to be done.",
       detail: "By import and export trade data, the system efficiently manages customer data, ensuring that you receive relevant and timely updates. All you need to do is add the customer data management system at the beginning, and it will streamline your workflow and enhance productivity.",
     },
   ],
@@ -418,7 +418,7 @@ export default function ManufacturingSolutionsPage() {
       <FadeInUp className="py-24" style={{ backgroundColor: PRIMARY_COLOR }}>
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Looking to Meet a Solution Expert?</h2>
-          <p className="text-gray-200 text-lg mb-8 max-w-2xl mx-auto">Get personalized guidance on how Tendata can transform your import export business</p>
+          <p className="text-gray-200 text-lg mb-8 max-w-2xl mx-auto">Get personalized guidance on how TradeDataCRM can transform your import export business</p>
           <Link href="/contact" className="inline-flex items-center gap-2 px-10 py-4 rounded-lg font-semibold text-white text-lg transition hover:scale-105" style={{ backgroundColor: ACCENT_COLOR }}>
             Get Connected <FaArrowRight />
           </Link>

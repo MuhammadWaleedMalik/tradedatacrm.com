@@ -39,10 +39,10 @@ const imagesArray = {
 // ============================================================================
 const companyInfo = {
   heading: "Company",
-  title: "TENDATA TECH CO., LIMITED (Tendata)",
+  title: "TradeDataCRM TECH CO., LIMITED (TradeDataCRM)",
   founded: "founded in 2005",
   headquarters: "headquartered in Shanghai's Lujiazui Financial District",
-  description: "is a digital international trade service provider relying on big data and AI. As a pioneer in this field, Tendata is committed to providing comprehensive solutions for enterprises going global. Up to now, it has served more than 100,000 partners worldwide.",
+  description: "is a digital international trade service provider relying on big data and AI. As a pioneer in this field, TradeDataCRM is committed to providing comprehensive solutions for enterprises going global. Up to now, it has served more than 100,000 partners worldwide.",
   imageKey: "office",
 };
 
@@ -95,7 +95,7 @@ const awardsData = [
 const demoFormData = {
   heading: "Target Customer Acquisition & Intelligent Decision-Making",
   subheading: "Global Trade Marketing Intelligent Decision-Making SaaS Platform",
-  title: "Welcome Tendata iTrader",
+  title: "Welcome TradeDataCRM iTrader",
   buttonText: "Submit",
   whatsappNumber: "+852-84320133",
   phoneNumber: "12345678",
@@ -196,7 +196,7 @@ export default function CompanyPage() {
               </Link>
             </div>
             <div className="hidden lg:block">
-              <img src={imagesArray.hero} alt="Tendata About" className="w-full h-full object-cover" />
+              <img src={imagesArray.hero} alt="TradeDataCRM About" className="w-full h-full object-cover" />
             </div>
           </div>
         </div>
@@ -206,13 +206,13 @@ export default function CompanyPage() {
       <FadeInUp className="py-20" style={{ backgroundColor: BG_WHITE }}>
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>About Tendata</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>About TradeDataCRM</h2>
             <p className="text-gray-600 text-lg">
               {companyInfo.title}, {companyInfo.founded} and {companyInfo.headquarters}. {companyInfo.description}
             </p>
           </div>
           <div className="rounded-2xl overflow-hidden shadow-xl">
-            <img src={imagesArray.office} alt="Tendata Office" className="w-full h-auto" />
+            <img src={imagesArray.office} alt="TradeDataCRM Office" className="w-full h-auto" />
           </div>
         </div>
       </FadeInUp>
