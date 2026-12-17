@@ -9,8 +9,8 @@ export interface ISettings extends Document {
 
 const SettingsSchema = new Schema<ISettings>(
   {
-    contactEmail: { type: String, default: "info@tendata.com" },
-    contactPhone: { type: String, default: "(+86) 187 2199 2033" },
+    contactEmail: { type: String, default: "contact@tradedatacrm.invalid" },
+    contactPhone: { type: String, default: "12345678" },
     contactAddress: { type: String, default: "Shanghai, China" },
     siteName: { type: String, default: "TradeDataCRM" },
   },
