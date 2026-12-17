@@ -13,7 +13,7 @@ interface SettingsData {
 
 const Footer = () => {
   const [settings, setSettings] = useState<SettingsData>({
-    contactEmail: "tradedatacrm@info.com",
+    contactEmail: "contact@tradedatacrm.invalid",
     contactPhone: "(+86) 187 2199 2033",
     contactAddress: "Shanghai, China",
     siteName: "Tendata",
